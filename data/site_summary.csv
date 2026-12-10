@@ -1,0 +1,59 @@
+site,batch,proposed_group,group_name,group_reason,licence_strength,perpetual,ends_on_deletion,ai_mentioned_in_terms,privacy_ai_mentions,improve_wording_rows,seller_ai_rules
+Etsy,,A,A (trains and says so),seller-content clause permits AI training,broad,yes,unclear,"yes (ai_use_by_platform 4, ai_training 1, no_training_promise 1, anti_scraping(AI) 1)",0,0,0
+Folksy,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Amazon Handmade,,E1,E1 (terms not readable or incomplete),seller agreement not found: URL not found: seller link https://sellercentral.amazon.com/gp/help/external/201824360 not publicly readable (thin text (751 chars; JS-only?),broad,yes,unclear,yes (seller_ai_rules 1),1 (permits_training 1),0,1
+Not On The High Street,,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,no,2 (ai_feature_only 2),0,0
+Fybe,,D,D (explicit ban / promise not to train),seller-content clause says content is not used to train,limited,unclear,unclear,"yes (no_training_promise 1, ai_use_by_platform 1)",1 (ai_feature_only 1),0,0
+Ko-fi,,B,"B (broad licence, no AI-training clause) [licence: limited]","broad seller-content licence, no AI-training clause (recall check)",limited,unclear,unclear,no,0,0,0
+Redbubble,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,yes,no,1 (permits_training 1),0,0
+Society6,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,no,yes,no,0,0,0
+Printful,0,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+eBay,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (recall check)",broad,yes,unclear,yes (ai_use_by_platform 2),"14 (permits_training 8, ai_feature_only 6)",1,0
+Mercari,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Shopify,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (recall check)",broad,unclear,no,no,1 (ai_feature_only 1),1,0
+Big Cartel,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Wix,,E1,E1 (terms not readable or incomplete),"terms incomplete: terms incomplete when fetched (7,790 chars): sections load on click; render did not load them",not found,unclear,unclear,no,0,0,0
+Gumroad,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,"7 (ai_feature_only 6, prohibits_training 1)",0,0
+Carrd,,D,D (explicit ban / promise not to train),seller-content clause says content is not used to train,broad,yes,unclear,yes (no_training_promise 1),0,0,0
+VGen,,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Marmalade Handmade,1,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,yes (seller_ai_rules 1),1 (prohibits_training 1),0,1
+Bonanza,1,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,no,0,0,0
+Depop,1,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,yes (ai_use_by_platform 2),1 (ai_feature_only 1),1,0
+Poshmark,1,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,yes (ai_use_by_platform 1),0,0,0
+Vinted,1,A,A (trains and says so),seller-content clause permits AI training,broad,yes,unclear,yes (ai_training 1),0,0,0
+Artfinder,1,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,unclear,unclear,no,0,0,0
+Saatchi Art,1,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,no,yes,no,0,0,0
+Fine Art America,1,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,"yes (anti_scraping(AI) 1, ai_use_by_platform 1)",0,0,0
+Storenvy,1,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Mayhem,1,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,"yes (ai_use_by_platform 4, seller_ai_rules 2)",0,0,2
+ACGGoods,1,B,"B (broad licence, no AI-training clause) [licence: limited]","broad seller-content licence, no AI-training clause (recall check)",limited,unclear,unclear,yes (seller_ai_rules 2),0,0,2
+INPRNT,1,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (recall check)",broad,unclear,unclear,yes (seller_ai_rules 2),0,0,2
+DeviantArt,1,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,unclear,unclear,"yes (anti_scraping(AI) 4, seller_ai_rules 4)",0,0,4
+ArtStation,1,D,D (explicit ban / promise not to train),seller-content clause says content is not used to train,broad,yes,yes,"yes (ai_use_by_platform 6, seller_ai_rules 4, anti_scraping(AI) 3, no_training_promise 2)",0,1,4
+Threadless,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (recall check)",broad,no,yes,no,0,0,0
+TeePublic,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,yes,no,1 (prohibits_training 1),0,0
+Zazzle,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,yes,yes (ai_use_by_platform 1),0,0,0
+Spreadshirt,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (recall check)",broad,unclear,unclear,yes (ai_use_by_platform 1),0,0,0
+Displate,2,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,yes (ai_use_by_platform 4),1 (ai_feature_only 1),1,0
+Printify,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,"yes (seller_ai_rules 10, ai_use_by_platform 4)",6 (ai_feature_only 6),0,10
+Gelato,2,B,"B (broad licence, no AI-training clause) [licence: limited]","broad seller-content licence, no AI-training clause (recall check)",limited,unclear,unclear,yes (anti_scraping(AI) 1),1 (ai_feature_only 1),0,0
+Patreon,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Itch.io,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,yes,no,0,0,0
+Payhip,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,unclear,unclear,no,0,0,0
+Sellfy,2,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,no,1 (ai_feature_only 1),0,0
+Podia,2,B,"B (broad licence, no AI-training clause) [licence: limited]","broad seller-content licence, no AI-training clause (recall check)",limited,unclear,unclear,no,0,0,0
+Lemon Squeezy,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Creative Market,2,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,1 (ai_feature_only 1),0,0
+Creative Fabrica,3,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,unclear,unclear,no,0,0,0
+Teachers Pay Teachers,3,B,"B (broad licence, no AI-training clause) [licence: limited]","broad seller-content licence, no AI-training clause (keyword rules)",limited,yes,unclear,no,0,0,0
+Cara,3,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,"yes (seller_ai_rules 3, ai_use_by_platform 1)",0,0,3
+Squarespace,3,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+BigCommerce,3,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,no,0,0,0
+Ecwid,3,E2,"E2 (readable, no seller-content licence or AI-training clause found after recall check)",readable; no seller-content licence or AI-training clause found after recall check,not found,unclear,unclear,no,1 (ai_feature_only 1),2,0
+Webflow,3,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (recall check)",broad,unclear,unclear,"yes (seller_ai_rules 1, ai_use_by_platform 1)",0,1,1
+WooCommerce,3,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,unclear,unclear,yes (ai_use_by_platform 3),0,0,0
+Weebly,3,E1,E1 (terms not readable or incomplete),terms fail: thin text (202 chars; JS-only?),not found,unclear,unclear,no,0,0,0
+Spoonflower,3,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,unclear,unclear,no,0,0,0
+Faire,3,E1,E1 (terms not readable or incomplete),terms fail: thin text (267 chars; JS-only?),not found,unclear,unclear,no,0,0,0
+Artsy,3,B,"B (broad licence, no AI-training clause)","broad seller-content licence, no AI-training clause (keyword rules)",broad,yes,unclear,yes (anti_scraping(AI) 1),0,0,0
+Uncommon Goods,3,E1,E1 (terms not readable or incomplete),terms robots: not fetched (robots.txt),not found,unclear,unclear,no,0,0,0

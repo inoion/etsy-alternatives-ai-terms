@@ -1,0 +1,31 @@
+Amazon Handmade [terms] wayback 2022-12-31: licence_strength not found → broad
+Amazon Handmade [terms] wayback 2023-12-31: licence_strength not found → broad
+Amazon Handmade [terms] wayback 2025-01-01: licence_strength not found → broad
+Amazon Handmade [terms] wayback 2026-01-01: licence_strength not found → broad
+Amazon Handmade [terms] wayback 2026-02-16: licence_strength not found → broad
+Amazon Handmade [terms] current (proxy, 2026-12-08): licence_strength not found → broad
+Fybe [seller] wayback 2026-10-01: licence_strength limited → not found
+Fybe [seller] current (plain, 2026-12-08): licence_strength limited → not found
+Gelato [terms] wayback 2023-05-30: licence_strength unclear → limited
+Gelato [terms] wayback 2023-09-22: licence_strength broad → limited
+INPRNT [terms] wayback 2022-12-08: licence_strength not found → unclear
+INPRNT [terms] wayback 2023-11-06: licence_strength not found → unclear
+INPRNT [terms] wayback 2024-04-06: licence_strength not found → unclear
+INPRNT [terms] wayback 2025-04-02: licence_strength not found → unclear
+INPRNT [terms] current (proxy, 2026-12-08): licence_strength not found → unclear
+Vinted [terms] current (manual, 2026-12-09): ai_training no → yes
+Zazzle [seller] wayback 2025-12-26: licence_strength limited → not found
+Zazzle [seller] wayback 2026-09-09: licence_strength limited → not found
+Zazzle [seller] current (proxy, 2026-12-09): licence_strength limited → not found
+eBay [seller] wayback 2023-01-01: licence_strength not found → broad
+eBay [seller] wayback 2024-01-01: licence_strength not found → broad
+eBay [seller] wayback 2025-01-01: licence_strength not found → broad
+eBay [seller] wayback 2026-01-01: licence_strength not found → broad
+eBay [seller] wayback 2026-10-01: licence_strength not found → broad
+eBay [seller] current (plain, 2026-12-08): licence_strength not found → broad
+eBay [terms] wayback 2023-01-01: licence_strength not found → broad
+eBay [terms] wayback 2024-01-01: licence_strength not found → broad
+eBay [terms] wayback 2025-01-01: licence_strength not found → broad
+eBay [terms] wayback 2026-01-01: licence_strength not found → broad
+eBay [terms] wayback 2026-10-01: licence_strength not found → broad
+eBay [terms] current (plain, 2026-12-08): licence_strength not found → broad

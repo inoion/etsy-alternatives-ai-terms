@@ -1,0 +1,167 @@
+at,site,doc_type,url,stage,http_status,method,reason
+2026-12-08T10:07:52Z,Etsy,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:52Z,Ko-fi,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:53Z,Society6,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:53Z,Mercari,home,https://www.mercari.com/,seed,200,proxy,no legal links in home HTML (JS-only?)
+2026-12-08T10:07:54Z,Big Cartel,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:54Z,Gumroad,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:54Z,Carrd,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:56Z,Wix,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:56Z,Folksy,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:57Z,Mercari,terms,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:57Z,Mercari,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:07:57Z,Mercari,privacy,,seed,,,legal link not found on home/hop2
+2026-12-08T10:08:00Z,Amazon Handmade,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:08:02Z,Printful,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:08:02Z,Redbubble,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:08:04Z,VGen,home,https://vgen.co/,seed,200,plain,no legal links in home HTML (JS-only?)
+2026-12-08T10:08:07Z,VGen,terms,,seed,,,legal link not found on home/hop2
+2026-12-08T10:08:07Z,VGen,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:08:07Z,VGen,privacy,,seed,,,legal link not found on home/hop2
+2026-12-08T10:09:14Z,Fybe,robots,https://fybe.com/robots.txt,robots,,plain,plain: ConnectError: [Errno 11002] getaddrinfo failed; proxy: http 500
+2026-12-08T10:10:58Z,Fybe,home,https://fybe.com/,seed,,plain,plain: ConnectError: [Errno 11002] getaddrinfo failed; proxy: http 500
+2026-12-08T10:11:37Z,Folksy,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:37Z,Amazon Handmade,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:37Z,Ko-fi,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:38Z,Redbubble,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:38Z,Society6,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:38Z,Printful,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:39Z,Mercari,home,https://www.mercari.com/,seed,200,proxy,no legal links in home HTML (JS-only?)
+2026-12-08T10:11:39Z,Mercari,terms,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:39Z,Mercari,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:39Z,Mercari,privacy,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:39Z,Wix,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:40Z,Gumroad,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:40Z,Carrd,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:40Z,VGen,home,https://vgen.co/,seed,200,proxy,no legal links in home HTML (JS-only?)
+2026-12-08T10:11:40Z,VGen,terms,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:40Z,VGen,seller,,seed,,,legal link not found on home/hop2
+2026-12-08T10:11:40Z,VGen,privacy,,seed,,,legal link not found on home/hop2
+2026-12-08T10:13:13Z,Fybe,robots,https://fybe.com/robots.txt,robots,,plain,plain: ConnectError: [Errno 11002] getaddrinfo failed; proxy: http 500
+2026-12-08T10:14:27Z,Fybe,home,https://fybe.com/,seed,,plain,plain: ConnectError: [Errno 11002] getaddrinfo failed; proxy: http 500
+2026-12-08T10:14:43Z,Big Cartel,robots,https://www.bigcartel.com/robots.txt,robots,200,plain,plain: empty body; proxy: empty body
+2026-12-08T10:14:44Z,Carrd,robots,https://carrd.com/robots.txt,robots,200,plain,plain: empty body; proxy: empty body
+2026-12-08T10:15:51Z,Ko-fi,robots,https://more.ko-fi.com/robots.txt,robots,200,plain,plain: empty body; proxy: empty body
+2026-12-08T10:15:57Z,Carrd,robots,https://carrd.com/robots.txt,robots,200,plain,plain: empty body; proxy: empty body
+2026-12-08T10:16:00Z,Big Cartel,robots,https://www.bigcartel.com/robots.txt,robots,200,plain,plain: empty body; proxy: empty body
+2026-12-08T10:17:04Z,Fybe,robots,https://fybe.com/robots.txt,robots,,plain,plain: ConnectError: [Errno 11002] getaddrinfo failed; proxy: http 500
+2026-12-08T10:59:48Z,Amazon Handmade,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:48Z,Ko-fi,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:50Z,Society6,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:52Z,Wix,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:52Z,Carrd,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:52Z,Gumroad,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:53Z,Folksy,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:55Z,Mercari,home,https://www.mercari.com/,seed,200,proxy,no legal links in home HTML (JS-only?)
+2026-12-08T10:59:55Z,Mercari,terms,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:55Z,Mercari,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:55Z,Mercari,privacy,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:58Z,Printful,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:59Z,VGen,home,https://vgen.co/,seed,200,proxy,no legal links in home HTML (JS-only?)
+2026-12-08T10:59:59Z,VGen,terms,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:59Z,VGen,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:59Z,VGen,privacy,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T10:59:59Z,Redbubble,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:01:32Z,Folksy,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:01:32Z,Ko-fi,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:01:32Z,Redbubble,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:01:33Z,Society6,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:01:37Z,Amazon Handmade,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:02:11Z,Printful,terms,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:02:11Z,Printful,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:02:14Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,collect,200,plain,thin text (751 chars; JS-only?)
+2026-12-08T11:02:14Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,seed,200,plain,seller agreement not publicly readable (thin text (751 chars; JS-only?))
+2026-12-08T11:02:14Z,Amazon Handmade,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:02:30Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,collect,200,plain,thin text (751 chars; JS-only?)
+2026-12-08T11:02:34Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,collect,200,proxy,thin text (751 chars; JS-only?)
+2026-12-08T11:02:34Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,seed,200,proxy,seller agreement not publicly readable (thin text (751 chars; JS-only?))
+2026-12-08T11:02:34Z,Amazon Handmade,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:29Z,Folksy,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:29Z,Ko-fi,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:29Z,Redbubble,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:30Z,Society6,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:30Z,Printful,terms,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:30Z,Printful,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:31Z,Mercari,home,https://www.mercari.com/,seed,200,render,no legal links in home HTML (JS-only?)
+2026-12-08T11:04:31Z,Mercari,terms,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:31Z,Mercari,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:31Z,Mercari,privacy,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:32Z,Wix,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:32Z,Gumroad,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:32Z,Carrd,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:33Z,VGen,home,https://vgen.co/,seed,200,render,no legal links in home HTML (JS-only?)
+2026-12-08T11:04:33Z,VGen,terms,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:33Z,VGen,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:33Z,VGen,privacy,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:04:34Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,collect,200,plain,thin text (751 chars; JS-only?)
+2026-12-08T11:04:36Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,collect,200,proxy,thin text (751 chars; JS-only?)
+2026-12-08T11:04:36Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,seed,200,proxy,seller agreement not publicly readable (thin text (751 chars; JS-only?))
+2026-12-08T11:04:36Z,Amazon Handmade,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:20:45Z,Wix,terms,https://www.wix.com/about/terms-of-use,wayback-current,200,wayback_current,Wayback copy incomplete too (7790 chars; no section 2)
+2026-12-08T11:21:25Z,Wix,terms,https://www.wix.com/about/terms-of-use,wayback-current,200,wayback_current,Wayback copy incomplete too (7790 chars; no section 2)
+2026-12-08T11:21:45Z,Mercari,privacy,https://www.mercari.com/privacy/,wayback-current,,wayback_current,no Wayback snapshot
+2026-12-08T11:23:13Z,Wix,terms,https://www.wix.com/about/terms-of-use,wayback-current,200,wayback_current,Wayback copy incomplete too (7790 chars; no section 2)
+2026-12-08T11:23:37Z,Mercari,terms,https://www.mercari.com/tos/,wayback-current,301,wayback_current,redirects to https://www.mercari.com/us/help_center/topics/account/policies/terms-of-service/
+2026-12-08T11:23:58Z,Mercari,privacy,https://www.mercari.com/privacy/,wayback-current,301,wayback_current,redirects to https://www.mercari.com/us/help_center/topics/account/policies/mercari-privacy-policy/
+2026-12-08T11:24:30Z,Printful,terms,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:24:30Z,Printful,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:24:30Z,Mercari,home,https://www.mercari.com/,seed,200,render,no legal links in home HTML (JS-only?)
+2026-12-08T11:24:33Z,VGen,home,https://vgen.co/,seed,200,render,no legal links in home HTML (JS-only?)
+2026-12-08T11:24:33Z,VGen,privacy,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:24:34Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,collect,200,plain,thin text (751 chars; JS-only?)
+2026-12-08T11:24:36Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,collect,200,proxy,thin text (751 chars; JS-only?)
+2026-12-08T11:24:36Z,Amazon Handmade,seller,https://sellercentral.amazon.com/gp/help/external/201824360,seed,200,proxy,seller agreement not publicly readable (thin text (751 chars; JS-only?))
+2026-12-08T11:24:36Z,Amazon Handmade,seller,,seed,,,legal link not found (home/hop2/sitemap)
+2026-12-08T11:24:50Z,Printful,privacy,https://www.printful.com/policies/privacy,collect,200,render,thin text (25 chars; JS-only?)
+2026-12-08T11:28:08Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (325 chars; JS-only?)
+2026-12-08T11:28:19Z,Zibbet,robots,https://www.zibbet.com/robots.txt,robots,,plain,"plain: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zibbet.com'. (_ssl.c:1010); proxy: http 404"
+2026-12-08T11:28:20Z,Vinted,hub,https://www.vinted.com/member/signup/select_type?ref_url=%2Fitems%2Fnew,seed,,,robots-disallowed
+2026-12-08T11:28:22Z,Zibbet,home,https://www.zibbet.com/,seed,,plain,"plain: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zibbet.com'. (_ssl.c:1010); proxy: http 404"
+2026-12-08T11:28:40Z,Storenvy,seller,https://storenvy.bolddesk.com/kb/article/248/store-owners-agreement,collect,,,robots-disallowed
+2026-12-08T11:28:41Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (325 chars; JS-only?)
+2026-12-08T11:28:42Z,Vinted,privacy,https://www.vinted.com/privacy-policy,collect,200,plain,thin text (358 chars; JS-only?)
+2026-12-08T11:28:58Z,Zibbet,robots,https://www.zibbet.com/robots.txt,robots,,plain,"plain: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zibbet.com'. (_ssl.c:1010); proxy: http 404"
+2026-12-08T11:29:50Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (325 chars; JS-only?)
+2026-12-08T11:29:50Z,Vinted,hub,https://www.vinted.com/member/signup/select_type?ref_url=%2Fitems%2Fnew,seed,,,robots-disallowed
+2026-12-08T11:29:52Z,Zibbet,robots,https://www.zibbet.com/robots.txt,robots,,plain,"plain: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zibbet.com'. (_ssl.c:1010); proxy: http 404"
+2026-12-08T11:29:56Z,Zibbet,home,https://www.zibbet.com/,seed,,plain,"plain: ConnectError: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: Hostname mismatch, certificate is not valid for 'www.zibbet.com'. (_ssl.c:1010); proxy: http 404"
+2026-12-08T11:29:57Z,Storenvy,seller,https://storenvy.bolddesk.com/kb/article/248/store-owners-agreement,collect,,,robots-disallowed
+2026-12-08T11:29:58Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (325 chars; JS-only?)
+2026-12-08T11:30:00Z,Vinted,privacy,https://www.vinted.com/privacy-policy,collect,200,plain,thin text (358 chars; JS-only?)
+2026-12-08T12:09:52Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (325 chars; JS-only?)
+2026-12-08T12:09:58Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,render,thin text (113 chars; JS-only?)
+2026-12-08T12:09:58Z,Vinted,hub,https://www.vinted.com/member/signup/select_type?ref_url=%2Fitems%2Fnew,seed,,,robots-disallowed
+2026-12-08T12:09:58Z,Vinted,hub,https://www.vinted.com/member/signup/select_type?ref_url=%2Fitems%2Fnew,seed,,,robots-disallowed
+2026-12-08T12:10:01Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (329 chars; JS-only?)
+2026-12-08T12:10:15Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,render,thin text (113 chars; JS-only?)
+2026-12-08T12:10:16Z,Vinted,privacy,https://www.vinted.com/privacy-policy,collect,200,plain,thin text (358 chars; JS-only?)
+2026-12-08T12:10:16Z,Vinted,privacy,https://www.vinted.com/privacy-policy,collect,,render,"render cap reached (Vinted, 2)"
+2026-12-08T12:10:18Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (325 chars; JS-only?)
+2026-12-08T12:10:18Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,,render,"render cap reached (Vinted, 2)"
+2026-12-08T12:10:20Z,Vinted,privacy,https://www.vinted.com/privacy-policy,collect,200,plain,thin text (358 chars; JS-only?)
+2026-12-08T12:10:20Z,Vinted,privacy,https://www.vinted.com/privacy-policy,collect,,render,"render cap reached (Vinted, 2)"
+2026-12-08T12:10:59Z,Teespring,home,https://teespring.com/,seed,200,plain,brand name not found on fetched home page (Spring Is Shutting Down: Keep Selling on Amaze Commerce | amazecommerce.com)
+2026-12-08T12:13:04Z,Zazzle,robots,https://www.zazzle.com/robots.txt,robots,403,plain,plain: http 403; proxy: http 500
+2026-12-08T12:15:12Z,Zazzle,home,https://www.zazzle.com/,seed,403,plain,plain: http 403; proxy: http 500
+2026-12-08T12:15:16Z,Patreon,privacy,https://privacy.patreon.com/,collect,200,plain,thin text (14 chars; JS-only?)
+2026-12-09T05:25:23Z,Faire,terms,https://www.faire.com/tos,collect,200,plain,thin text (267 chars; JS-only?)
+2026-12-09T05:25:24Z,Uncommon Goods,terms,https://www.uncommongoods.com/all/terms,seed,,,robots-disallowed
+2026-12-09T05:25:27Z,Square Online,home,https://squareup.com/us/en/online-store,seed,200,plain,brand name not found on fetched home page (Sell online - build a free online store or eCommerce website | Square | Square |)
+2026-12-09T05:25:27Z,Weebly,terms,https://www.weebly.com/in/terms-of-service/,collect,200,plain,thin text (202 chars; JS-only?)
+2026-12-09T05:27:54Z,GoDaddy,home,https://www.godaddy.com/,seed,403,plain,plain: http 403; proxy: http 500
+2026-12-09T05:27:55Z,Uncommon Goods,terms,https://www.uncommongoods.com/all/terms,collect,,,robots-disallowed
+2026-12-09T05:27:56Z,Faire,terms,https://www.faire.com/tos,collect,200,plain,thin text (267 chars; JS-only?)
+2026-12-09T05:27:56Z,Weebly,terms,https://www.weebly.com/in/terms-of-service/,collect,200,plain,thin text (202 chars; JS-only?)
+2026-12-09T05:27:56Z,Creative Fabrica,privacy,https://www.iubenda.com/privacy-policy/24976076/legal,collect,,,robots-disallowed
+2026-12-09T05:27:56Z,Uncommon Goods,privacy,https://www.uncommongoods.com/all/privacy,collect,200,plain,thin text (0 chars; JS-only?)
+2026-12-09T05:27:58Z,Faire,privacy,https://www.faire.com/privacy,collect,200,plain,thin text (267 chars; JS-only?)
+2026-12-09T05:27:58Z,Weebly,privacy,https://www.weebly.com/in/privacy/,collect,200,plain,thin text (200 chars; JS-only?)
+2026-12-09T05:27:58Z,Teachers Pay Teachers,privacy,https://privacy.teacherspayteachers.com/policies,collect,200,plain,thin text (14 chars; JS-only?)
+2026-12-09T05:31:28Z,Ko-fi,robots,https://more.ko-fi.com/robots.txt,robots,200,plain,plain: empty body; proxy: http 500
+2026-12-09T05:37:31Z,Carrd,terms,https://carrd.com/terms,wayback,,wayback,no Wayback snapshot since 2022
+2026-12-09T05:38:28Z,Depop,terms,https://www.depop.com/help/terms-of-service/,wayback,,wayback,no Wayback snapshot since 2022
+2026-12-09T05:39:57Z,Artfinder,terms,https://www.artfinder.com/help/terms-and-conditions/,wayback,,wayback,no Wayback snapshot since 2022
+2026-12-09T09:38:06Z,Storenvy,seller,https://storenvy.bolddesk.com/kb/article/248/store-owners-agreement,recheck,,,robots-disallowed
+2026-12-09T09:38:19Z,Vinted,terms,https://www.vinted.com/terms_and_conditions,collect,200,plain,thin text (325 chars; JS-only?)
+2026-12-09T09:38:19Z,Printful,terms,https://www.printful.com/policies/terms-of-service,collect,200,plain,thin text (27 chars; JS-only?)
+2026-12-09T09:38:53Z,Ko-fi,robots,https://more.ko-fi.com/robots.txt,robots,200,plain,plain: empty body; proxy: http 500

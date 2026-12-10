@@ -1,0 +1,164 @@
+at,ckey,site,action,status,content_scope,actor,direction,reviewer_note
+2026-12-09T06:40:43Z,8ca370cf00d6de1a,Gelato,reset,pending,licence_to_user,unclear,unclear,
+2026-12-09T06:40:43Z,7e7bbe7e870bbaf4,Vinted,reset,pending,seller_content,partners_vendors,permits_training,
+2026-12-09T06:40:43Z,3b8528a60c0c58cd,ArtStation,reset,pending,licence_to_user,unclear,unclear,
+2026-12-09T06:40:43Z,37f5b0567ef9b763,Big Cartel,reset,pending,licence_to_user,unclear,unclear,
+2026-12-09T06:40:43Z,69490a12a580950b,Big Cartel,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,99356b35e0f0ab85,Big Cartel,reset,pending,licence_to_user,partners_vendors,unclear,
+2026-12-09T06:40:43Z,2998f2589effea3a,Etsy,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,8259db5c4ba9c0a0,Gelato,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,8cf3f4ed9ad3e3c8,Gumroad,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,6037be20381b4d49,Gumroad,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,6316b5ad29bca5ba,INPRNT,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,0fab58c3c05c0f8e,Mercari,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,951bc29dd824fcf4,Mercari,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,3f4397e8c1ac0855,Patreon,reset,pending,licence_to_user,unclear,unclear,
+2026-12-09T06:40:43Z,da3afbd836c9b074,Printful,reset,pending,licence_to_user,third_party_tool,unclear,
+2026-12-09T06:40:43Z,e17457d777dbc748,Printify,reset,pending,licence_to_user,unclear,unclear,
+2026-12-09T06:40:43Z,19233765754faa77,Saatchi Art,reset,pending,licence_to_user,unclear,unclear,
+2026-12-09T06:40:43Z,ae3580b831fbb057,Society6,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,440be4bf16ba07e1,Webflow,reset,pending,licence_to_user,platform,unclear,
+2026-12-09T06:40:43Z,8a40a8ffe61a9f30,Zazzle,reset,pending,licence_to_user,unclear,unclear,
+2026-12-09T06:40:43Z,b7dd8315d7622c9d,Amazon Handmade,reset,pending,personal_data,platform,permits_training,
+2026-12-09T06:40:43Z,7bd7b81c5e76405a,eBay,reset,pending,personal_data,unclear,permits_training,
+2026-12-09T06:40:43Z,7d9b391a3e7195c5,eBay,reset,pending,personal_data,platform,permits_training,
+2026-12-09T07:33:01Z,39c4810eb0337412,Etsy,convert,ai_checked,seller_content,partners_vendors,permits_training,key quote of site Etsy (AI-checked)
+2026-12-09T07:33:01Z,7e7bbe7e870bbaf4,Vinted,convert,ai_checked,seller_content,partners_vendors,permits_training,key quote of site Vinted (AI-checked)
+2026-12-09T07:33:01Z,414f534f18058700,Carrd,convert,ai_checked,seller_content,platform,prohibits_training,key quote of site Carrd (AI-checked)
+2026-12-09T07:33:01Z,175a8991a0660598,Fybe,convert,ai_checked,seller_content,platform,prohibits_training,key quote of site Fybe (AI-checked)
+2026-12-09T07:33:01Z,9fa285a0b8e21b63,ArtStation,convert,ai_checked,seller_content,unclear,prohibits_training,key quote of site ArtStation (AI-checked)
+2026-12-09T07:36:23Z,723d4a0a12d95031,ACGGoods,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site ACGGoods (AI-checked)
+2026-12-09T07:36:23Z,faac3bb3225f4578,Artsy,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Artsy (AI-checked)
+2026-12-09T07:36:23Z,a5ffc028cfdb3ec4,Depop,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Depop (AI-checked)
+2026-12-09T07:36:23Z,33a41fe3a54ce98f,DeviantArt,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site DeviantArt (AI-checked)
+2026-12-09T07:36:23Z,97dd47b8c5a28e75,eBay,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site eBay (AI-checked)
+2026-12-09T07:36:23Z,76d65c8090a7097f,Gelato,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Gelato (AI-checked)
+2026-12-09T07:36:23Z,504afa52290089a5,INPRNT,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site INPRNT (AI-checked)
+2026-12-09T07:36:23Z,6d127f979d2e5a4f,Poshmark,site ai_check,ai_checked,seller_content,third_party_tool,unclear,key quote of site Poshmark (AI-checked)
+2026-12-09T07:36:23Z,c8d97f50f980d3e0,Printify,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Printify (AI-checked)
+2026-12-09T07:36:23Z,947292e1a55d9aa3,Spreadshirt,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Spreadshirt (AI-checked)
+2026-12-09T07:36:23Z,92afc01b8866bdf4,Webflow,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Webflow (AI-checked)
+2026-12-09T07:36:23Z,cfb9fe2089915964,WooCommerce,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site WooCommerce (AI-checked)
+2026-12-09T07:36:23Z,3b2599664bca29ca,Zazzle,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Zazzle (AI-checked)
+2026-12-09T07:36:23Z,abfdc33785e4e29f,Artfinder,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Artfinder (AI-checked)
+2026-12-09T07:36:23Z,f30aceed9dac1885,Itch.io,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Itch.io (AI-checked)
+2026-12-09T07:36:23Z,635a99a43930957d,Ko-fi,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Ko-fi (AI-checked)
+2026-12-09T07:36:23Z,9387c53df789b1d5,Mercari,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Mercari (AI-checked)
+2026-12-09T07:36:23Z,bb8d7a931ad3cc7c,Patreon,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Patreon (AI-checked)
+2026-12-09T07:36:23Z,54fb34fa3d23fe69,Podia,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Podia (AI-checked)
+2026-12-09T07:36:23Z,6277b0a296e1f5d6,Shopify,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Shopify (AI-checked)
+2026-12-09T07:36:23Z,4619eaf35ef4dff9,Teachers Pay Teachers,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Teachers Pay Teachers (AI-checked)
+2026-12-09T07:36:23Z,df5ea63113c1da04,Threadless,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Threadless (AI-checked)
+2026-12-09T07:36:23Z,e3bdc334a88fda87,Big Cartel,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Big Cartel (AI-checked)
+2026-12-09T07:36:23Z,4cc1874f0dc291cf,BigCommerce,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site BigCommerce (AI-checked)
+2026-12-09T07:36:23Z,bbca283478d4756c,Creative Fabrica,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Creative Fabrica (AI-checked)
+2026-12-09T07:36:23Z,ec8fc1491bdc970f,Creative Market,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Creative Market (AI-checked)
+2026-12-09T07:36:23Z,b5cb736e5f672c65,Folksy,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Folksy (AI-checked)
+2026-12-09T07:36:23Z,b27e6547346e82f2,Gumroad,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Gumroad (AI-checked)
+2026-12-09T07:36:23Z,85a3bce7e1357bb5,Payhip,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Payhip (AI-checked)
+2026-12-09T07:36:23Z,05cd76f71f85077a,Printful,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Printful (AI-checked)
+2026-12-09T07:36:23Z,5615b4d43b642c17,Redbubble,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Redbubble (AI-checked)
+2026-12-09T07:36:23Z,8639dc7032fe7b85,Saatchi Art,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Saatchi Art (AI-checked)
+2026-12-09T07:36:23Z,d2c1250b785ab0a6,Society6,site ai_check,ai_checked,seller_content,platform,ai_feature_only,key quote of site Society6 (AI-checked)
+2026-12-09T07:36:23Z,f843e21d828c2cc2,Spoonflower,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Spoonflower (AI-checked)
+2026-12-09T07:36:23Z,018562f9a36941de,Squarespace,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Squarespace (AI-checked)
+2026-12-09T07:36:23Z,32f5e04f70bbefa4,TeePublic,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site TeePublic (AI-checked)
+2026-12-09T07:36:23Z,b533c81aefedd217,VGen,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site VGen (AI-checked)
+2026-12-09T07:36:56Z,39c4810eb0337412,Etsy,reset,pending,seller_content,partners_vendors,permits_training,
+2026-12-09T07:36:56Z,7e7bbe7e870bbaf4,Vinted,reset,pending,seller_content,partners_vendors,permits_training,
+2026-12-09T07:36:56Z,9fa285a0b8e21b63,ArtStation,reset,pending,seller_content,unclear,prohibits_training,
+2026-12-09T07:36:56Z,414f534f18058700,Carrd,reset,pending,seller_content,platform,prohibits_training,
+2026-12-09T07:36:56Z,175a8991a0660598,Fybe,reset,pending,seller_content,platform,prohibits_training,
+2026-12-09T07:36:56Z,faac3bb3225f4578,Artsy,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,e3bdc334a88fda87,Big Cartel,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:56Z,ec8fc1491bdc970f,Creative Market,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,a5ffc028cfdb3ec4,Depop,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,b5cb736e5f672c65,Folksy,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,9387c53df789b1d5,Mercari,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,bb8d7a931ad3cc7c,Patreon,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,6d127f979d2e5a4f,Poshmark,reset,pending,seller_content,third_party_tool,unclear,
+2026-12-09T07:36:56Z,05cd76f71f85077a,Printful,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,c8d97f50f980d3e0,Printify,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,5615b4d43b642c17,Redbubble,reset,pending,seller_content,partners_vendors,unclear,
+2026-12-09T07:36:56Z,018562f9a36941de,Squarespace,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,4619eaf35ef4dff9,Teachers Pay Teachers,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:56Z,32f5e04f70bbefa4,TeePublic,reset,pending,seller_content,partners_vendors,unclear,
+2026-12-09T07:36:56Z,b533c81aefedd217,VGen,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:56Z,723d4a0a12d95031,ACGGoods,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:56Z,abfdc33785e4e29f,Artfinder,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:56Z,4cc1874f0dc291cf,BigCommerce,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:56Z,bbca283478d4756c,Creative Fabrica,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,97dd47b8c5a28e75,eBay,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,76d65c8090a7097f,Gelato,reset,pending,seller_content,partners_vendors,unclear,
+2026-12-09T07:36:57Z,504afa52290089a5,INPRNT,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,f30aceed9dac1885,Itch.io,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:57Z,635a99a43930957d,Ko-fi,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,85a3bce7e1357bb5,Payhip,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,54fb34fa3d23fe69,Podia,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,8639dc7032fe7b85,Saatchi Art,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:57Z,6277b0a296e1f5d6,Shopify,reset,pending,seller_content,partners_vendors,unclear,
+2026-12-09T07:36:57Z,d2c1250b785ab0a6,Society6,reset,pending,seller_content,platform,ai_feature_only,
+2026-12-09T07:36:57Z,f843e21d828c2cc2,Spoonflower,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:57Z,947292e1a55d9aa3,Spreadshirt,reset,pending,seller_content,partners_vendors,unclear,
+2026-12-09T07:36:57Z,df5ea63113c1da04,Threadless,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:57Z,92afc01b8866bdf4,Webflow,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,cfb9fe2089915964,WooCommerce,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,3b2599664bca29ca,Zazzle,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:36:57Z,33a41fe3a54ce98f,DeviantArt,reset,pending,seller_content,unclear,unclear,
+2026-12-09T07:36:57Z,b27e6547346e82f2,Gumroad,reset,pending,seller_content,platform,unclear,
+2026-12-09T07:37:45Z,39c4810eb0337412,Etsy,restore,ai_checked,seller_content,partners_vendors,permits_training,key quote of site Etsy (AI-checked)
+2026-12-09T07:37:45Z,7e7bbe7e870bbaf4,Vinted,restore,ai_checked,seller_content,partners_vendors,permits_training,key quote of site Vinted (AI-checked)
+2026-12-09T07:37:45Z,414f534f18058700,Carrd,restore,ai_checked,seller_content,platform,prohibits_training,key quote of site Carrd (AI-checked)
+2026-12-09T07:37:45Z,175a8991a0660598,Fybe,restore,ai_checked,seller_content,platform,prohibits_training,key quote of site Fybe (AI-checked)
+2026-12-09T07:37:45Z,9fa285a0b8e21b63,ArtStation,restore,ai_checked,seller_content,unclear,prohibits_training,key quote of site ArtStation (AI-checked)
+2026-12-09T07:37:46Z,723d4a0a12d95031,ACGGoods,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site ACGGoods (AI-checked)
+2026-12-09T07:37:46Z,faac3bb3225f4578,Artsy,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Artsy (AI-checked)
+2026-12-09T07:37:46Z,a5ffc028cfdb3ec4,Depop,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Depop (AI-checked)
+2026-12-09T07:37:46Z,33a41fe3a54ce98f,DeviantArt,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site DeviantArt (AI-checked)
+2026-12-09T07:37:46Z,97dd47b8c5a28e75,eBay,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site eBay (AI-checked)
+2026-12-09T07:37:46Z,76d65c8090a7097f,Gelato,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Gelato (AI-checked)
+2026-12-09T07:37:46Z,504afa52290089a5,INPRNT,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site INPRNT (AI-checked)
+2026-12-09T07:37:46Z,6d127f979d2e5a4f,Poshmark,site ai_check,ai_checked,seller_content,third_party_tool,unclear,key quote of site Poshmark (AI-checked)
+2026-12-09T07:37:46Z,c8d97f50f980d3e0,Printify,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Printify (AI-checked)
+2026-12-09T07:37:46Z,947292e1a55d9aa3,Spreadshirt,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Spreadshirt (AI-checked)
+2026-12-09T07:37:46Z,92afc01b8866bdf4,Webflow,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Webflow (AI-checked)
+2026-12-09T07:37:46Z,cfb9fe2089915964,WooCommerce,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site WooCommerce (AI-checked)
+2026-12-09T07:37:46Z,3b2599664bca29ca,Zazzle,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Zazzle (AI-checked)
+2026-12-09T07:37:46Z,abfdc33785e4e29f,Artfinder,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Artfinder (AI-checked)
+2026-12-09T07:37:46Z,f30aceed9dac1885,Itch.io,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Itch.io (AI-checked)
+2026-12-09T07:37:46Z,635a99a43930957d,Ko-fi,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Ko-fi (AI-checked)
+2026-12-09T07:37:46Z,9387c53df789b1d5,Mercari,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Mercari (AI-checked)
+2026-12-09T07:37:46Z,bb8d7a931ad3cc7c,Patreon,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Patreon (AI-checked)
+2026-12-09T07:37:46Z,54fb34fa3d23fe69,Podia,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Podia (AI-checked)
+2026-12-09T07:37:46Z,6277b0a296e1f5d6,Shopify,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Shopify (AI-checked)
+2026-12-09T07:37:46Z,4619eaf35ef4dff9,Teachers Pay Teachers,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Teachers Pay Teachers (AI-checked)
+2026-12-09T07:37:46Z,df5ea63113c1da04,Threadless,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Threadless (AI-checked)
+2026-12-09T07:37:46Z,e3bdc334a88fda87,Big Cartel,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Big Cartel (AI-checked)
+2026-12-09T07:37:46Z,4cc1874f0dc291cf,BigCommerce,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site BigCommerce (AI-checked)
+2026-12-09T07:37:46Z,bbca283478d4756c,Creative Fabrica,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Creative Fabrica (AI-checked)
+2026-12-09T07:37:46Z,ec8fc1491bdc970f,Creative Market,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Creative Market (AI-checked)
+2026-12-09T07:37:46Z,b5cb736e5f672c65,Folksy,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Folksy (AI-checked)
+2026-12-09T07:37:46Z,b27e6547346e82f2,Gumroad,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Gumroad (AI-checked)
+2026-12-09T07:37:46Z,85a3bce7e1357bb5,Payhip,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Payhip (AI-checked)
+2026-12-09T07:37:46Z,05cd76f71f85077a,Printful,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Printful (AI-checked)
+2026-12-09T07:37:46Z,5615b4d43b642c17,Redbubble,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site Redbubble (AI-checked)
+2026-12-09T07:37:46Z,8639dc7032fe7b85,Saatchi Art,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Saatchi Art (AI-checked)
+2026-12-09T07:37:46Z,d2c1250b785ab0a6,Society6,site ai_check,ai_checked,seller_content,platform,ai_feature_only,key quote of site Society6 (AI-checked)
+2026-12-09T07:37:46Z,f843e21d828c2cc2,Spoonflower,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site Spoonflower (AI-checked)
+2026-12-09T07:37:46Z,018562f9a36941de,Squarespace,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Squarespace (AI-checked)
+2026-12-09T07:37:46Z,32f5e04f70bbefa4,TeePublic,site ai_check,ai_checked,seller_content,partners_vendors,unclear,key quote of site TeePublic (AI-checked)
+2026-12-09T07:37:46Z,b533c81aefedd217,VGen,site ai_check,ai_checked,seller_content,unclear,unclear,key quote of site VGen (AI-checked)
+2026-12-09T09:35:24Z,8e6d0f61199d690b,Ecwid,ai_check (content_scope fix),ai_checked,seller_content,unclear,unclear,"AI-checked by Claude (not a person), 2026-12-09, at the user's direction: content_scope unclear -> seller_content. Section 8 'Customer Content': the customer (the merchant) grants Lightspeed a worldwide, sublicensable, transferable licence over Customer Content."
+2026-12-09T09:35:24Z,bf1febec7bf45b66,Lemon Squeezy,ai_check (content_scope fix),ai_checked,support_or_other,unclear,unclear,"AI-checked by Claude (not a person), 2026-12-09, at the user's direction: content_scope seller_content -> support_or_other. The licence in Exhibit 1 covers Usage Data and Feedback, not the seller's content or products."
+2026-12-09T09:35:24Z,e23f42f3825e1eb6,Storenvy,ai_check (content_scope fix),ai_checked,unclear,unclear,unclear,"AI-checked by Claude (not a person), 2026-12-09, at the user's direction: content_scope seller_content -> unclear. The licence covers 'Third Party Content', which the terms do not define; it cannot be read as a licence over the seller's own content."
+2026-12-09T11:58:09Z,39c4810eb0337412,Etsy,site change,confirmed,seller_content,partners_vendors,permits_training,"key quote of site Etsy, confirmed with its group"
+2026-12-09T11:58:09Z,7e7bbe7e870bbaf4,Vinted,site change,confirmed,seller_content,partners_vendors,permits_training,"key quote of site Vinted, confirmed with its group"
+2026-12-09T11:58:09Z,9fa285a0b8e21b63,ArtStation,site change,confirmed,seller_content,unclear,prohibits_training,"key quote of site ArtStation, confirmed with its group"
+2026-12-09T11:58:09Z,414f534f18058700,Carrd,site change,confirmed,seller_content,platform,prohibits_training,"key quote of site Carrd, confirmed with its group"
+2026-12-09T11:58:09Z,175a8991a0660598,Fybe,site change,confirmed,seller_content,platform,prohibits_training,"key quote of site Fybe, confirmed with its group"
+2026-12-09T12:00:27Z,d23ff078e1142ac7,Etsy,second quote on page,ai_checked,seller_content,partners_vendors,prohibits_training,"Etsy no-copycat promise, shown next to the key quote (AI-checked)"
+2026-12-10T06:57:46Z,b27e6547346e82f2,Gumroad,site ai_check (key quote released),pending,seller_content,platform,unclear,
+2026-12-10T06:57:46Z,b911336ebf5b46ce,Gumroad,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Gumroad (AI-checked)
+2026-12-10T06:57:46Z,54fb34fa3d23fe69,Podia,site ai_check (key quote released),pending,seller_content,platform,unclear,
+2026-12-10T06:57:46Z,d47fcb8417f0550c,Podia,site ai_check,ai_checked,seller_content,platform,unclear,key quote of site Podia (AI-checked)
+2026-12-10T06:57:46Z,5439e44730f601ec,Big Cartel,ai_check,ai_checked,seller_content,partners_vendors,unclear,"Second quote: Merchant User Agreement grant (irrevocable, sublicenseable, transferable, worldwide; during the period Big Cartel provides Services). Checked against saved seller page 87."

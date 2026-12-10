@@ -1,0 +1,17 @@
+ACGGoods [terms]: 0 → 2 between wayback 2026-05-08 and wayback 2026-09-03
+Amazon Handmade [terms]: 0 → 4 between wayback 2025-01-01 and wayback 2026-01-01
+Artsy [terms]: 0 → 2 between wayback 2023-12-31 and wayback 2024-12-31
+DeviantArt [terms]: 0 → 11 between wayback 2022-07-14 and wayback 2023-05-03
+Displate [terms]: 0 → 4 between wayback 2024-09-27 and wayback 2025-12-31
+Etsy [seller]: 0 → 2 between wayback 2024-06-16 and wayback 2024-09-22
+Etsy [terms]: 0 → 18 between wayback 2022-07-31 and current (proxy, 2026-12-09)
+Fine Art America [terms]: 0 → 5 between wayback 2026-04-20 and current (proxy, 2026-12-08)
+Fybe [terms]: 0 → 2 between wayback 2026-10-01 and current (plain, 2026-12-08)
+Gelato [terms]: 0 → 2 between wayback 2023-09-22 and wayback 2024-12-18
+INPRNT [seller]: 0 → 3 between wayback 2022-12-03 and wayback 2023-12-02
+INPRNT [terms]: 0 → 3 between wayback 2022-12-08 and wayback 2023-11-06
+Printify [terms]: 0 → 41 between wayback 2026-09-05 and current (plain, 2026-12-08)
+Squarespace [terms]: 0 → 2 between wayback 2025-01-01 and wayback 2026-01-01
+Zazzle [terms]: 0 → 2 between wayback 2025-04-01 and wayback 2025-12-31
+eBay [seller]: 0 → 3 between wayback 2023-01-01 and wayback 2024-01-01
+eBay [terms]: 0 → 3 between wayback 2023-01-01 and wayback 2024-01-01

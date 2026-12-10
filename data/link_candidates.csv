@@ -1,0 +1,5 @@
+site,doc_type,score,in_footer,found_on,text,url
+Printful,hub,5,True,home,policies,https://www.printful.com/policies
+Printful,hub,5,True,hop2:hub,policies,https://www.printful.com/policies
+Printful,privacy,6,True,home,privacy policy,https://www.printful.com/policies/privacy
+Printful,privacy,6,True,hop2:hub,privacy policy,https://www.printful.com/policies/privacy
