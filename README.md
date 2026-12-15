@@ -20,6 +20,16 @@ The sortable page is `dist/index.html` (open it locally in a browser; no server 
 - **Opt-out scope:** we searched the terms we read for opt-outs. Help-centre pages and account settings were not
   checked.
 
+## Screenshots
+
+The page, with the headline counts and the table (data as of 9 Dec 2026):
+
+![The results page: headline counts and the sortable table](docs/screenshots/01-results-page.png)
+
+Filtered to group D, the sites that promise not to train AI on seller content:
+
+![The table filtered to group D: Fybe, Carrd and ArtStation with their quotes](docs/screenshots/02-table-filtered-group-D.png)
+
 ## What this is
 
 From 16 December 2026, Etsy's terms let Etsy and its partners use seller content to train AI. This project reads the
@@ -43,6 +53,10 @@ A short write-up is in [`dist/summary.md`](dist/summary.md).
 | `data/diffs/` | paragraph-level diffs behind each change in History |
 | `review/*.csv` | review decisions (comma-separated, UTF-8): clauses, sites, changes |
 | `tracker/` | the Python pipeline |
+
+## How it works
+
+![Pipeline: discover, fetch, clean, extract, history, review, publish](docs/screenshots/03-pipeline.png)
 
 ## Method
 
@@ -110,6 +124,10 @@ python -m tracker verify-diffs  # paragraph diffs between copies -> data/diffs/
 python -m tracker review        # local review page at 127.0.0.1 (confirm / fix / reject)
 python -m tracker publish       # -> dist/index.html, terms.csv, changes.csv, README.md, summary.md
 ```
+
+What the end of `publish` looks like:
+
+![Terminal output of python -m tracker publish](docs/screenshots/05-publish-run.png)
 
 Other commands:
 
